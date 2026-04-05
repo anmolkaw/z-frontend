@@ -1,0 +1,23 @@
+export const initialTransactions = [
+  { id: 'tx-1', date: '2026-01-02', amount: 4200, category: 'Salary', type: 'income' },
+  { id: 'tx-2', date: '2026-01-05', amount: 170, category: 'Groceries', type: 'expense' },
+  { id: 'tx-3', date: '2026-01-08', amount: 60, category: 'Transport', type: 'expense' },
+  { id: 'tx-4', date: '2026-01-10', amount: 120, category: 'Utilities', type: 'expense' },
+  { id: 'tx-5', date: '2026-01-12', amount: 240, category: 'Freelance', type: 'income' },
+  { id: 'tx-6', date: '2026-01-20', amount: 90, category: 'Entertainment', type: 'expense' },
+  { id: 'tx-7', date: '2026-02-01', amount: 4200, category: 'Salary', type: 'income' },
+  { id: 'tx-8', date: '2026-02-04', amount: 230, category: 'Groceries', type: 'expense' },
+  { id: 'tx-9', date: '2026-02-11', amount: 130, category: 'Dining', type: 'expense' },
+  { id: 'tx-10', date: '2026-02-16', amount: 180, category: 'Healthcare', type: 'expense' },
+  { id: 'tx-11', date: '2026-02-21', amount: 340, category: 'Investments', type: 'income' },
+  { id: 'tx-12', date: '2026-02-24', amount: 110, category: 'Transport', type: 'expense' },
+  { id: 'tx-13', date: '2026-03-01', amount: 4200, category: 'Salary', type: 'income' },
+  { id: 'tx-14', date: '2026-03-05', amount: 260, category: 'Groceries', type: 'expense' },
+  { id: 'tx-15', date: '2026-03-09', amount: 140, category: 'Dining', type: 'expense' },
+  { id: 'tx-16', date: '2026-03-13', amount: 300, category: 'Shopping', type: 'expense' },
+  { id: 'tx-17', date: '2026-03-19', amount: 500, category: 'Freelance', type: 'income' },
+  { id: 'tx-18', date: '2026-03-26', amount: 95, category: 'Entertainment', type: 'expense' },
+  { id: 'tx-19', date: '2026-04-01', amount: 4200, category: 'Salary', type: 'income' },
+  { id: 'tx-20', date: '2026-04-03', amount: 210, category: 'Groceries', type: 'expense' },
+  { id: 'tx-21', date: '2026-04-04', amount: 80, category: 'Transport', type: 'expense' }
+];
